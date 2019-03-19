@@ -8,7 +8,9 @@ Cách chăm sóc sức khỏe khi mang thai mà các ông chồng nên tham kh�
 Việc đưa vợ đi khám thai không chỉ giúp cho vợ bạn có được tâm lý thoải mái mà còn giúp cho bạn có thể tận mắt nhìn thấy sự trưởng thành của bé yêu qua từng giai đoạn khác nhau. Bên cạnh đó thì việc khám thai đều đặn sẽ giúp cho bạn chủ động hơn trong mọi tình huống có thể xảy ra.
   
 Cách [chăm sóc sức khỏe cho vợ bầu khi mang thai](https://mangthai.net/cham-soc-vo-khi-mang-thai/)
-##Lưu ý việc tiêm phòng
+
+## Lưu ý việc tiêm phòng
+
 Phụ nữ khi mang thai cần tiêm vac xin phòng uốn ván hai lần, mỗi lần cách nhau ít nhất một tháng. Việc tiêm vac xin sẽ giúp cho cả mẹ và bé tránh được bệnh uốn ván. Vì vậy mà các ông chồng nên lưu ý và đưa vợ đi tiêm đúng lịch.
 ## Giúp vợ ngủ đủ giấc và sâu giấc
 Có nhiều phụ nữ khi mang thai sẽ trở nên trằn trọc, khó ngủ và ngủ không được sâu giấc. Do vậy các ông chồng cần thực hiện các động tác massage nhẹ nhàng giúp cho vợ lưu thông khí huyết để ngủ sâu giấc hơn và đảm bảo được vợ ngủ đủ 8 tiếng mỗi ngày.
